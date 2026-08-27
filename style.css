@@ -7,7 +7,9 @@
 
 .nav,
 .hero-content,
-.form {
+.form-section,
+.submit-btn,
+.footer-container {
     max-width: 72rem;
 }
 
@@ -80,7 +82,6 @@
 }
 
 /* Hero Section */
-
 .hero-section {
     background: linear-gradient(to right, #0069D0, rgba(109, 168, 0, 0.71));
 
@@ -131,29 +132,24 @@
 }
 
 /* Registration Section */
-
 .registration-section {
     background: #f7f8fc;
     min-height: 500px;
     padding: 42px 0 0px;
 }
 
-
 /* Tabs */
-
 .registration-tabs {
     max-width: 64.5rem;
-    margin: 0 auto 95px;
+    margin: 0 auto 44px;
 
     display: flex;
     align-items: center;
 
-    background: #fff;
-
     padding: 14px 16px;
-
+        
     border-radius: 20px;
-
+    background: #fff;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
 }
 
@@ -164,23 +160,23 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
     gap: 12px;
 
     min-height: 56px;
-
     border-radius: 15px;
-
-    color: #26364d;
-
+    
     font-size: 16px;
     font-weight: 500;
-
+    
     cursor: pointer;
-
     transition: .3s;
 }
 
+.tab a {
+    display: inline-block;
+    text-decoration: none;
+    color: #26364d;
+}
 
 .tab i {
     font-size: 19px;
@@ -190,12 +186,15 @@
 .tab.active {
     background: #087cbe;
     color: #fff;
-
+    
     font-weight: 600;
 }
-/* =========================
-   REGISTRATION CONTENT
-========================= */
+
+.tab.active a {
+    color: #fff;
+}
+
+/* Registration Content */
 
 .registration-content {
     background: #f7f8fc;
@@ -203,7 +202,6 @@
 }
 
 .form-section {
-    max-width: 72rem;
     margin: 0 auto 32px;
     padding: 0 40px;
 }
@@ -255,7 +253,7 @@
 .laptop-question > label {
     display: block;
     color: #26364d;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
     margin-bottom: 9px;
 }
@@ -276,7 +274,7 @@
 /* Select Fields */
 
 .select-field {
-    height: 48px;
+    height: 55px;
 
     display: flex;
     align-items: center;
@@ -285,11 +283,11 @@
     padding: 0 15px;
 
     background: #fff;
-    border: 1px solid #cfd5de;
-    border-radius: 8px;
+    border: 2px solid #cfd5de;
+    border-radius: 12px;
 
     color: #aeb7c5;
-    font-size: 14px;
+    font-size: 18px;
 
     cursor: pointer;
 }
@@ -307,7 +305,7 @@
 /* Input Fields */
 
 .input-field {
-    height: 48px;
+    height: 55px;
 
     display: flex;
     align-items: center;
@@ -315,15 +313,15 @@
     padding: 0 14px;
 
     background: #fff;
-    border: 1px solid #cfd5de;
-    border-radius: 8px;
+    border: 2px solid #cfd5de;
+    border-radius: 12px;
 
     color: #aeb7c5;
 }
 
 .input-field > i {
     color: #aeb7b8;
-    font-size: 14px;
+    font-size: 17px;
     margin-right: 11px;
 }
 
@@ -336,7 +334,7 @@
     background: transparent;
 
     font-family: inherit;
-    font-size: 14px;
+    font-size: 17px;
     color: #26364d;
 }
 
@@ -354,20 +352,20 @@
 
 textarea {
     width: 100%;
-    height: 80px;
+    height: 100px;
 
     resize: none;
 
     padding: 13px;
 
     background: #fff;
-    border: 1px solid #cfd5de;
-    border-radius: 8px;
+    border: 2px solid #cfd5de;
+    border-radius: 12px;
 
     outline: none;
 
     font-family: inherit;
-    font-size: 14px;
+    font-size: 17px;
 }
 
 textarea::placeholder {
@@ -392,22 +390,20 @@ textarea::placeholder {
     align-items: center;
     gap: 6px;
 
-    font-size: 14px;
+    font-size: 18px;
     color: #26364d;
 }
 
 .radio-options input {
+    width: 16px;
+    height: 16px;
     accent-color: #087cbe;
 }
 
-
-/* =========================
-   UPLOAD PICTURE
-========================= */
-
+/* Upload Box */
 .upload-box {
     width: 100%;
-    min-height: 190px;
+    min-height: 280px;
 
     display: flex;
     flex-direction: column;
@@ -416,13 +412,13 @@ textarea::placeholder {
 
     background: #fafbfc;
 
-    border: 1px dashed #c7d0db;
+    border: 2px dashed #c7d0db;
     border-radius: 8px;
 }
 
 .upload-icon {
-    width: 45px;
-    height: 45px;
+    width: 64px;
+    height: 64px;
 
     display: flex;
     align-items: center;
@@ -437,19 +433,19 @@ textarea::placeholder {
 }
 
 .upload-icon i {
-    font-size: 20px;
+    font-size: 26px;
 }
 
 .upload-btn {
     border: none;
-    border-radius: 7px;
+    border-radius: 10px;
 
-    padding: 11px 20px;
+    padding: 12px 24px;
 
-    background: #087cbe;
+    background: #0b73b7;
     color: #fff;
 
-    font-size: 14px;
+    font-size: 18px;
     font-weight: 600;
 
     cursor: pointer;
@@ -463,20 +459,15 @@ textarea::placeholder {
 .upload-info p {
     margin: 3px 0;
 
-    color: #9aa5b3;
-    font-size: 11px;
+    color: #6b7280;
+    font-size: 12px;
 }
 
-
-/* =========================
-   TERMS
-========================= */
-
+/* Terms */
 .terms-box {
     padding: 17px;
 
     background: #f4f8fc;
-
     border: 1px solid #d7e1ed;
     border-radius: 8px;
 }
@@ -486,11 +477,11 @@ textarea::placeholder {
     align-items: flex-start;
     gap: 10px;
 
-    margin-bottom: 13px;
+    margin-bottom: 16px;
 
-    color: #667487;
+    color: #374151;
 
-    font-size: 13px;
+    font-size: 14.5px;
     line-height: 1.55;
 }
 
@@ -498,16 +489,18 @@ textarea::placeholder {
     width: 15px;
     height: 15px;
 
-    margin-top: 2px;
+    margin-top: 4px;
 
     accent-color: #087cbe;
 }
 
 .terms-bottom {
+    
+    border-top: 1px solid #cfcfcf;
     margin: 15px 0 0;
-
+    padding: 15px 0 0;
     color: #667487;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .terms-bottom a {
@@ -515,27 +508,21 @@ textarea::placeholder {
     text-decoration: none;
 }
 
-
-/* =========================
-   IMPORTANT NOTICE
-========================= */
-
+/* Important Notice */
 .important-notice {
     max-width: calc(72rem - 80px);
 
     margin: 0 auto 80px;
-
     padding: 14px 16px;
 
     display: flex;
     align-items: flex-start;
     gap: 12px;
 
-    background: #edf6fd;
-
     border: 1px solid #cddfec;
     border-radius: 8px;
-
+    
+    background: #edf6fd;
     color: #526477;
 }
 
@@ -543,7 +530,7 @@ textarea::placeholder {
     margin-top: 3px;
 
     color: #087cbe;
-    font-size: 15px;
+    font-size: 18px;
 }
 
 .important-notice strong {
@@ -551,59 +538,51 @@ textarea::placeholder {
 
     margin-bottom: 3px;
 
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .important-notice p {
     margin: 0;
-    font-size: 12px;
+    font-size: 14px;
 }
 
-
-/* =========================
-   SUBMIT BUTTON
-========================= */
-
+/* Submit */
 .submit-btn {
-    width: calc(100% - 80px);
-    max-width: 72rem;
-
+    width: 84.5%;
     height: 50px;
-
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    border: none;
+    border-radius: 8px;
+    
+    background: #087cbe;
+    color: #fff;
+    
+    font-size: 14px;
+    font-weight: 600;
+    
+    cursor: pointer;
+    padding: 0 40px;
+    margin: 0 auto;
+}
+.submit {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 9px;
-
-    margin: 0 auto;
-
-    border: none;
-    border-radius: 8px;
-
-    background: #087cbe;
-    color: #fff;
-
-    font-size: 14px;
-    font-weight: 600;
-
-    cursor: pointer;
 }
 
-
-/* =========================
-   FOOTER
-========================= */
-
+/* Footer */
 .footer {
     background: #202020;
     color: #fff;
 }
 
 .footer-container {
-    max-width: 72rem;
-
     margin: 0 auto;
-
     padding: 45px 40px;
 
     display: grid;
@@ -615,18 +594,21 @@ textarea::placeholder {
 /* Footer About */
 
 .footer-logos img {
-    width: 85px;
+    width: 90px;
     margin-bottom: 12px;
+    margin-right: 5px;
+}
+.footer-logos .saylani {
+    width: 150px;
 }
 
 .footer-about > p {
     max-width: 280px;
-
     margin: 0 0 18px;
 
     color: #9ba1a9;
 
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.6;
 }
 
@@ -639,7 +621,7 @@ textarea::placeholder {
 
     color: #9ba1a9;
 
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.5;
 }
 
@@ -658,8 +640,8 @@ textarea::placeholder {
 }
 
 .social-icons i {
-    width: 28px;
-    height: 28px;
+    width: 34px;
+    height: 34px;
 
     display: flex;
     align-items: center;
@@ -669,7 +651,7 @@ textarea::placeholder {
     border-radius: 50%;
 
     color: #9299a1;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 
@@ -683,24 +665,24 @@ textarea::placeholder {
     gap: 8px;
 
     margin-top: 22px;
-    padding: 6px 12px;
+    padding: 8px 14px;
 
-    background: #78b82a;
+    background: linear-gradient(to right, #0B73B7, rgba(109, 168, 0, 0.71));;
     border-radius: 6px;
 }
 
 .google-play > span {
-    font-size: 21px;
+    font-size: 24px;
 }
 
 .google-play small {
     display: block;
-    font-size: 7px;
+    font-size: 9px;
 }
 
 .google-play strong {
     display: block;
-    font-size: 12px;
+    font-size: 14px;
 }
 
 
@@ -712,7 +694,7 @@ textarea::placeholder {
     margin: 0 0 23px;
     padding-bottom: 9px;
 
-    font-size: 16px;
+    font-size: 17px;
 }
 
 .footer-column h3::after {
@@ -724,20 +706,17 @@ textarea::placeholder {
     bottom: 0;
 
     width: 32px;
-    height: 2px;
+    height: 3px;
 
-    background: #087cbe;
+    background: linear-gradient(to right, #0B73B7, rgba(109, 168, 0, 0.71));;
 }
 
 .footer-column a {
     display: block;
 
     margin-bottom: 13px;
-
     color: #9299a1;
-
     text-decoration: none;
-
     font-size: 12px;
 }
 
@@ -772,69 +751,7 @@ textarea::placeholder {
     text-decoration: none;
 }
 
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 768px) {
-
-    .form-section {
-        padding: 0 20px;
-    }
-
-    .form-row {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    .registration-tabs {
-        margin-left: 20px;
-        margin-right: 20px;
-        overflow-x: auto;
-    }
-
-    .tab {
-        min-width: 160px;
-    }
-
-    .important-notice {
-        margin-left: 20px;
-        margin-right: 20px;
-    }
-
-    .submit-btn {
-        width: calc(100% - 40px);
-    }
-
-    .footer-container {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        gap: 12px;
-        text-align: center;
-    }
-}
-
-
-@media (max-width: 500px) {
-
-    .footer-container {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-bottom {
-        padding: 18px 20px;
-    }
-}
-
 /* Download Section */
-
-/* =========================
-   DOWNLOAD ID CARD
-========================= */
 
 .download-section {
     background: #f7f8fc;
